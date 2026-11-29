@@ -14,7 +14,20 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Sat, 28 Nov 2026 10:50:38 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 09:15:40 +0900</lastBuildDate>
+    <item>
+      <title>ワールド AI ニュース 2026-11-29 09:14:08</title>
+      <link>https://hanedaict.github.io/newspicker/episodes/2026-11-29_091408.mp3</link>
+      <guid isPermaLink="false">https://hanedaict.github.io/newspicker/episodes/2026-11-29_091408.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 09:15:40 +0900</pubDate>
+      <description>おはようございます。11月29日のワールド AI ニュースです。
+本日は、エーアイが銀行や政府の暗号技術を支える数十年来の数学的難問を解いた可能性があるという衝撃的な噂や、オープンエーアイがアップルを「サプライヤーに不当な圧力をかけた」として反訴したニュース、さらにベルギーでのグーグルのデータセンター建設停止命令など、世界のテック業界を揺るがす最新情報をお届けします。</description>
+      <enclosure url="https://hanedaict.github.io/newspicker/episodes/2026-11-29_091408.mp3" type="audio/mpeg" length="9137324" />
+      <podcast:transcript url="https://hanedaict.github.io/newspicker/episodes/2026-11-29_091408.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>09:31</itunes:duration>
+      <itunes:summary>おはようございます。11月29日のワールド AI ニュースです。
+本日は、エーアイが銀行や政府の暗号技術を支える数十年来の数学的難問を解いた可能性があるという衝撃的な噂や、オープンエーアイがアップルを「サプライヤーに不当な圧力をかけた」として反訴したニュース、さらにベルギーでのグーグルのデータセンター建設停止命令など、世界のテック業界を揺るがす最新情報をお届けします。</itunes:summary>
+    </item>
     <item>
       <title>ワールド AI ニュース 2026-11-28 10:48:34</title>
       <link>https://hanedaict.github.io/newspicker/episodes/2026-11-28_104834.mp3</link>
