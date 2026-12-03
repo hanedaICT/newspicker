@@ -14,7 +14,20 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Tue, 01 Dec 2026 17:54:32 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:08:26 +0900</lastBuildDate>
+    <item>
+      <title>ワールド AI ニュース 2026-12-04 05:06:14</title>
+      <link>https://hanedaict.github.io/newspicker/episodes/2026-12-04_050614.mp3</link>
+      <guid isPermaLink="false">https://hanedaict.github.io/newspicker/episodes/2026-12-04_050614.mp3</guid>
+      <pubDate>Fri, 04 Dec 2026 05:08:26 +0900</pubDate>
+      <description>おはようございます。12月4日のワールド AI ニュースです。
+本日は、エーアイによる暗号解読のリスクが現実味を帯び、ビットコイン価格が急落した衝撃的なニュースや、オープンエーアイが常駐型エージェント「ドッツ」を月額20ドルのプランで提供開始し、セールスフォースとの提携を拡大した話題、さらにロボットの視覚記憶に特化したスタートアップ、メモリーズ・エーアイの戦略的な挑戦など、エーアイが社会の基盤を揺るがし、進化を加速させる最新情報をお届けします。</description>
+      <enclosure url="https://hanedaict.github.io/newspicker/episodes/2026-12-04_050614.mp3" type="audio/mpeg" length="10535468" />
+      <podcast:transcript url="https://hanedaict.github.io/newspicker/episodes/2026-12-04_050614.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>10:58</itunes:duration>
+      <itunes:summary>おはようございます。12月4日のワールド AI ニュースです。
+本日は、エーアイによる暗号解読のリスクが現実味を帯び、ビットコイン価格が急落した衝撃的なニュースや、オープンエーアイが常駐型エージェント「ドッツ」を月額20ドルのプランで提供開始し、セールスフォースとの提携を拡大した話題、さらにロボットの視覚記憶に特化したスタートアップ、メモリーズ・エーアイの戦略的な挑戦など、エーアイが社会の基盤を揺るがし、進化を加速させる最新情報をお届けします。</itunes:summary>
+    </item>
     <item>
       <title>ワールド AI ニュース 2026-12-01 17:52:17</title>
       <link>https://hanedaict.github.io/newspicker/episodes/2026-12-01_175217.mp3</link>
