@@ -14,7 +14,20 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Fri, 04 Dec 2026 05:08:26 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 10:34:54 +0900</lastBuildDate>
+    <item>
+      <title>ワールド AI ニュース 2026-12-05 10:33:05</title>
+      <link>https://hanedaict.github.io/newspicker/episodes/2026-12-05_103305.mp3</link>
+      <guid isPermaLink="false">https://hanedaict.github.io/newspicker/episodes/2026-12-05_103305.mp3</guid>
+      <pubDate>Sat, 05 Dec 2026 10:34:54 +0900</pubDate>
+      <description>おはようございます。12月5日のワールド AI ニュースです。
+本日は、オープンエーアイが最新モデルの不振により収益目標に届かず、テック株の下落を招いている衝撃のニュースや、富士通が推論速度を10倍に高める新技術を発表した話題、さらにテスラが自動運転用チップの開発を中止し、フォックスコンが大規模なサイバー攻撃を受けるなど、エーアイ業界の光と影が交錯する最新情報をお届けします。</description>
+      <enclosure url="https://hanedaict.github.io/newspicker/episodes/2026-12-05_103305.mp3" type="audio/mpeg" length="11366828" />
+      <podcast:transcript url="https://hanedaict.github.io/newspicker/episodes/2026-12-05_103305.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>11:50</itunes:duration>
+      <itunes:summary>おはようございます。12月5日のワールド AI ニュースです。
+本日は、オープンエーアイが最新モデルの不振により収益目標に届かず、テック株の下落を招いている衝撃のニュースや、富士通が推論速度を10倍に高める新技術を発表した話題、さらにテスラが自動運転用チップの開発を中止し、フォックスコンが大規模なサイバー攻撃を受けるなど、エーアイ業界の光と影が交錯する最新情報をお届けします。</itunes:summary>
+    </item>
     <item>
       <title>ワールド AI ニュース 2026-12-04 05:06:14</title>
       <link>https://hanedaict.github.io/newspicker/episodes/2026-12-04_050614.mp3</link>
