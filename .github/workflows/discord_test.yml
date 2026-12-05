@@ -1,0 +1,33 @@
+name: Discord Notification Test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Send Discord test notification
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: |
+          python - <<'PY'
+          from scripts.discord_notify import send_discord_message
+
+          message = "【AIニュース通知テスト】\nGitHub ActionsからのDiscord通知確認です。"
+          if not send_discord_message(message):
+              raise SystemExit("Discord notification failed")
+          print("Discord notification succeeded")
+          PY
