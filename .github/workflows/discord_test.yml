@@ -9,10 +9,14 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 3
+    timeout-minutes: 5
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
+      - name: Download notification module
+        run: |
+          mkdir -p scripts
+          curl --fail --silent --show-error --location --max-time 60 \
+            "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/${GITHUB_SHA}/scripts/discord_notify.py" \
+            --output scripts/discord_notify.py
 
       - name: Setup Python
         uses: actions/setup-python@v5
