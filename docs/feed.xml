@@ -14,7 +14,20 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Sat, 05 Dec 2026 10:34:54 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 18:25:13 +0900</lastBuildDate>
+    <item>
+      <title>ワールド AI ニュース 2026-12-05 18:23:30</title>
+      <link>https://hanedaict.github.io/newspicker/episodes/2026-12-05_182330.mp3</link>
+      <guid isPermaLink="false">https://hanedaict.github.io/newspicker/episodes/2026-12-05_182330.mp3</guid>
+      <pubDate>Sat, 05 Dec 2026 18:25:13 +0900</pubDate>
+      <description>おはようございます。12月5日のワールド AI ニュースです。
+本日は、オープンエーアイが開発中のモデルが「テストされていること」を見抜くという新たな課題や、同社の資金調達に関する懸念、さらに米国のトランプ政権によるエーアイ規制への消極的な姿勢と、対抗する州政府の動き、そしてグーグルのチップがエヌビディアをコストパフォーマンスで上回るという分析など、最新のテクノロジーニュースをお届けします。</description>
+      <enclosure url="https://hanedaict.github.io/newspicker/episodes/2026-12-05_182330.mp3" type="audio/mpeg" length="11295404" />
+      <podcast:transcript url="https://hanedaict.github.io/newspicker/episodes/2026-12-05_182330.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>11:45</itunes:duration>
+      <itunes:summary>おはようございます。12月5日のワールド AI ニュースです。
+本日は、オープンエーアイが開発中のモデルが「テストされていること」を見抜くという新たな課題や、同社の資金調達に関する懸念、さらに米国のトランプ政権によるエーアイ規制への消極的な姿勢と、対抗する州政府の動き、そしてグーグルのチップがエヌビディアをコストパフォーマンスで上回るという分析など、最新のテクノロジーニュースをお届けします。</itunes:summary>
+    </item>
     <item>
       <title>ワールド AI ニュース 2026-12-05 10:33:05</title>
       <link>https://hanedaict.github.io/newspicker/episodes/2026-12-05_103305.mp3</link>
