@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Sat, 05 Dec 2026 18:25:13 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 09:49:35 +0900</lastBuildDate>
+    <item>
+      <title>ワールド AI ニュース 2026-12-06 09:47:44</title>
+      <link>https://hanedaict.github.io/newspicker/episodes/2026-12-06_094744.mp3</link>
+      <guid isPermaLink="false">https://hanedaict.github.io/newspicker/episodes/2026-12-06_094744.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:49:35 +0900</pubDate>
+      <description>おはようございます。12月6日のワールド AI ニュースです。本日は、オープンエーアイとアンソロピックによる暗号技術の脆弱性発見と、数学の難問である四次元ポアンカレ予想の証明、さらにエヌビディアのジェンスン・フアン氏による米議会証言など、世界を揺るがす最新情報をお届けします。</description>
+      <enclosure url="https://hanedaict.github.io/newspicker/episodes/2026-12-06_094744.mp3" type="audio/mpeg" length="10672940" />
+      <podcast:transcript url="https://hanedaict.github.io/newspicker/episodes/2026-12-06_094744.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>11:06</itunes:duration>
+      <itunes:summary>おはようございます。12月6日のワールド AI ニュースです。本日は、オープンエーアイとアンソロピックによる暗号技術の脆弱性発見と、数学の難問である四次元ポアンカレ予想の証明、さらにエヌビディアのジェンスン・フアン氏による米議会証言など、世界を揺るがす最新情報をお届けします。</itunes:summary>
+    </item>
     <item>
       <title>ワールド AI ニュース 2026-12-05 18:23:30</title>
       <link>https://hanedaict.github.io/newspicker/episodes/2026-12-05_182330.mp3</link>
