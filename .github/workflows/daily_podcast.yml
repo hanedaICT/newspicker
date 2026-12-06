@@ -66,8 +66,8 @@ jobs:
           git diff --cached --quiet || git commit -m "chore: add episode $(date -u +%Y-%m-%d) [skip ci]"
           # Ensure we integrate any remote updates before pushing to avoid rejects
           git fetch origin
-          git pull --rebase origin master || true
-          git push origin master || true
+          git pull --rebase origin master
+          git push origin master
 
       - name: Notify Discord on failure
         if: failure()
