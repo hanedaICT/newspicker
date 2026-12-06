@@ -47,6 +47,7 @@ jobs:
           name: tts-diagnostic-audio
           path: |
             docs/episodes/*_part*.wav
+            docs/episodes/*_part*.wav.pcm
             docs/episodes/*.tts.txt
             docs/episodes/*.tts_prompt.txt
           retention-days: 7
