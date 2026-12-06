@@ -1,3 +1,4 @@
+
 name: Discord Notification Test
 
 on:
@@ -11,27 +12,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Download notification module
-        run: |
-          mkdir -p scripts
-          curl --fail --silent --show-error --location --max-time 60 \
-            "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/${GITHUB_SHA}/scripts/discord_notify.py" \
-            --output scripts/discord_notify.py
+      - name: Simulate workflow failure
+        run: exit 1
 
-      - name: Setup Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-
-      - name: Send Discord test notification
+      - name: Notify Discord on failure
+        if: failure()
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
         run: |
-          python - <<'PY'
-          from scripts.discord_notify import send_discord_message
-
-          message = "【AIニュース通知テスト】\nGitHub ActionsからのDiscord通知確認です。"
-          if not send_discord_message(message):
-              raise SystemExit("Discord notification failed")
-          print("Discord notification succeeded")
-          PY
+          python3 -c 'import json, os; print(json.dumps({"content": "AIニュース配信処理失敗\nBranch: " + os.environ["GITHUB_REF_NAME"] + "\n" + os.environ["GITHUB_SERVER_URL"] + "/" + os.environ["GITHUB_REPOSITORY"] + "/actions/runs/" + os.environ["GITHUB_RUN_ID"]}))' | curl --fail --silent --show-error --max-time 30 -H 'Content-Type: application/json' --data-binary @- "$DISCORD_WEBHOOK_URL"
