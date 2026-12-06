@@ -68,3 +68,10 @@ jobs:
           git fetch origin
           git pull --rebase origin master || true
           git push origin master || true
+
+      - name: Notify Discord on failure
+        if: failure()
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: |
+          python3 -c 'import json, os; print(json.dumps({"content": "AIニュース配信処理失敗\nBranch: " + os.environ["GITHUB_REF_NAME"] + "\n" + os.environ["GITHUB_SERVER_URL"] + "/" + os.environ["GITHUB_REPOSITORY"] + "/actions/runs/" + os.environ["GITHUB_RUN_ID"]}))' | curl --fail --silent --show-error --max-time 30 -H 'Content-Type: application/json' --data-binary @- "$DISCORD_WEBHOOK_URL"
