@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Sun, 06 Dec 2026 09:49:35 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 09:58:13 +0900</lastBuildDate>
+    <item>
+      <title>ワールド AI ニュース 2026-12-07 09:56:24</title>
+      <link>https://hanedaict.github.io/newspicker/episodes/2026-12-07_095624.mp3</link>
+      <guid isPermaLink="false">https://hanedaict.github.io/newspicker/episodes/2026-12-07_095624.mp3</guid>
+      <pubDate>Mon, 07 Dec 2026 09:58:13 +0900</pubDate>
+      <description>おはようございます。12月7日のワールド AI ニュースです。本日は、イギリス政府による新たなエーアイ規制法の見送りや、ファーウェイの鴻蒙（こうもう）システムが1億台を突破した話題、さらにユーチューブによるエーアイ生成音楽の収益化停止など、世界を揺るがす最新ニュースをお届けします。</description>
+      <enclosure url="https://hanedaict.github.io/newspicker/episodes/2026-12-07_095624.mp3" type="audio/mpeg" length="11332652" />
+      <podcast:transcript url="https://hanedaict.github.io/newspicker/episodes/2026-12-07_095624.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>11:48</itunes:duration>
+      <itunes:summary>おはようございます。12月7日のワールド AI ニュースです。本日は、イギリス政府による新たなエーアイ規制法の見送りや、ファーウェイの鴻蒙（こうもう）システムが1億台を突破した話題、さらにユーチューブによるエーアイ生成音楽の収益化停止など、世界を揺るがす最新ニュースをお届けします。</itunes:summary>
+    </item>
     <item>
       <title>ワールド AI ニュース 2026-12-06 09:47:44</title>
       <link>https://hanedaict.github.io/newspicker/episodes/2026-12-06_094744.mp3</link>
