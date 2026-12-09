@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Tue, 08 Dec 2026 15:25:35 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 13:05:27 +0900</lastBuildDate>
+    <item>
+      <title>ワールド AI ニュース 2026-12-09 13:03:38</title>
+      <link>https://hanedaict.github.io/newspicker/episodes/2026-12-09_130338.mp3</link>
+      <guid isPermaLink="false">https://hanedaict.github.io/newspicker/episodes/2026-12-09_130338.mp3</guid>
+      <pubDate>Wed, 09 Dec 2026 13:05:27 +0900</pubDate>
+      <description>おはようございます。12月9日のワールド AI ニュースです。本日は、マイクロソフトが「エーアイが制御不能になりつつある」としてアメリカ議会に緊急の法整備を求めたニュースや、アマゾンによる1.1兆パラメーターの巨大モデル「エルゴ（Ergo）」の発表、さらにエーアイがもたらす雇用や人間関係への深い影響など、最新のニュースをお届けします。</description>
+      <enclosure url="https://hanedaict.github.io/newspicker/episodes/2026-12-09_130338.mp3" type="audio/mpeg" length="11233580" />
+      <podcast:transcript url="https://hanedaict.github.io/newspicker/episodes/2026-12-09_130338.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>11:42</itunes:duration>
+      <itunes:summary>おはようございます。12月9日のワールド AI ニュースです。本日は、マイクロソフトが「エーアイが制御不能になりつつある」としてアメリカ議会に緊急の法整備を求めたニュースや、アマゾンによる1.1兆パラメーターの巨大モデル「エルゴ（Ergo）」の発表、さらにエーアイがもたらす雇用や人間関係への深い影響など、最新のニュースをお届けします。</itunes:summary>
+    </item>
     <item>
       <title>ワールド AI ニュース 2026-12-08 15:23:30</title>
       <link>https://hanedaict.github.io/newspicker/episodes/2026-12-08_152330.mp3</link>
