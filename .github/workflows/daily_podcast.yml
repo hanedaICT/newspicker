@@ -61,6 +61,7 @@ jobs:
           
           git add docs/
           git reset -- 'docs/episodes/*_part*.wav'
+          git reset -- 'docs/episodes/*_part*.wav.pcm'
           git reset -- 'docs/episodes/*.tts.txt'
           git reset -- 'docs/episodes/*.tts_prompt.txt'
 
