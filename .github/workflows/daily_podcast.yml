@@ -40,16 +40,31 @@ jobs:
           set -x
           uv run python scripts/run_pipeline.py --debug
          
+      - name: Collect current TTS diagnostic audio
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/tts-diagnostic-audio"
+          {
+            git ls-files --others -z -- docs/episodes/
+            git diff --name-only -z HEAD -- docs/episodes/
+          } | while IFS= read -r -d '' file; do
+            case "$file" in
+              docs/episodes/*_part*.wav|docs/episodes/*_part*.wav.pcm|docs/episodes/*.tts.txt|docs/episodes/*.tts_prompt.txt)
+                if [ -f "$file" ]; then
+                  cp -- "$file" "$RUNNER_TEMP/tts-diagnostic-audio/"
+                fi
+                ;;
+            esac
+          done
+
       - name: Save TTS diagnostic audio
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: tts-diagnostic-audio
-          path: |
-            docs/episodes/*_part*.wav
-            docs/episodes/*_part*.wav.pcm
-            docs/episodes/*.tts.txt
-            docs/episodes/*.tts_prompt.txt
+          path: ${{ runner.temp }}/tts-diagnostic-audio/
           retention-days: 7
           if-no-files-found: warn
 
