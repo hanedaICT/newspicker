@@ -6,16 +6,36 @@ on:
     - cron: '0 3 * * 0'
   workflow_dispatch:  # 手動での実行可能
 
+concurrency:
+  group: news-production
+  cancel-in-progress: false
+  queue: max
+
 permissions:
   contents: write
 
 jobs:
   maintain:
+    if: github.ref == 'refs/heads/master'
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+
+      - name: Bind to current master
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/master
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          git fetch --no-tags --depth=1 origin refs/heads/master
+          base=$(git rev-parse FETCH_HEAD)
+          # Queued run uses the triggering workflow definition. Do not mix it
+          # with a changed definition in the newly fetched master.
+          test "$(git rev-parse "$GITHUB_SHA:.github/workflows/maintain_feeds.yml")" = "$(git rev-parse "$base:.github/workflows/maintain_feeds.yml")"
+          git checkout --detach "$base"
+          git checkout -B master "$base"
 
       - name: Install uv
         uses: astral-sh/setup-uv@v5

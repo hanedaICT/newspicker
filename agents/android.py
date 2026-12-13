@@ -263,8 +263,12 @@ def update_feed(
     feed_path: str | None = None,
     index_path: str | None = None,
     meta_path: str = "config/podcast_meta.yml",
+    *, cleanup_status: dict[str, bool] | None = None,
 ) -> str:
     """feed.xml に新エピソードを追加して保存する。feed_path を返す。"""
+    if cleanup_status is not None:
+        cleanup_status.clear()
+        cleanup_status.update(existing_rss_valid=False, rss_updated=False, html_updated=False)
     # feed_path: Noneならデフォルト値を使用
     if feed_path is None:
         feed_path = "docs/feed.xml"
@@ -287,6 +291,10 @@ def update_feed(
             tree = ET.parse(feed_path)
             root = tree.getroot()
             channel = root.find("channel")
+            if cleanup_status is not None:
+                cleanup_status["existing_rss_valid"] = (
+                    root.tag == "rss" and len(root.findall("channel")) == 1
+                )
         except ParseError as e:
             # 壊れた場合はバックアップして新規生成
             import shutil
@@ -352,12 +360,16 @@ def update_feed(
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n')
         tree.write(f, encoding="unicode", xml_declaration=False)
 
+    if cleanup_status is not None:
+        cleanup_status["rss_updated"] = True
     print(f"[android] feed.xml updated → {title_str}")
 
     try:
         episodes = _extract_episodes(channel)
         html = generate_index_html(podcast, episodes)
         _write_index_html(html, index_path)
+        if cleanup_status is not None:
+            cleanup_status["html_updated"] = True
         print(f"[android] index.html updated → {index_path}")
     except Exception as e:  # noqa: BLE001
         print(f"[android] index.html generation failed: {e}")
