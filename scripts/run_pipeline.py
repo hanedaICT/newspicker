@@ -54,7 +54,9 @@ def _write_srt(segments: list[tuple[str, int]], srt_path: str) -> None:
     print(f"[voice] Saved SRT {srt_path}")
 
 
-def run() -> None:
+def run(*, cleanup_result: dict | None = None) -> None:
+    if cleanup_result is not None:
+        cleanup_result.clear()
     jst = timezone(timedelta(hours=9))
     now = datetime.now(jst)
     date_str = now.strftime("%Y-%m-%d %H:%M:%S")
@@ -69,6 +71,11 @@ def run() -> None:
     os.makedirs(output_dir, exist_ok=True)
     mp3_path = f"{output_dir}/{timestamp}.mp3"
     wav_path = f"{output_dir}/{timestamp}.wav"
+
+    # Cleanup evidence only; do not change generation or collision handling.
+    fresh_media = (cleanup_result is not None and
+                   not os.path.lexists(mp3_path) and
+                   not os.path.lexists(mp3_path.replace(".mp3", ".srt")))
 
     # コマンドライン引数で--debugを受け付ける
     debug = getattr(run, "debug", False)
@@ -222,6 +229,7 @@ def run() -> None:
     srt_path = mp3_path.replace('.mp3', '.srt')
     _write_srt(srt_segments, srt_path)
     # feed.xml出力先を環境変数で切り替え
+    cleanup_status = {} if cleanup_result is not None else None
     update_feed(
         date_str=date_str,
         mp3_path=mp3_path,
@@ -229,6 +237,7 @@ def run() -> None:
         script=headline,
         duration_sec=duration_sec,
         feed_path=feed_path,
+        cleanup_status=cleanup_status,
     )
 
     # 使用済み URL を記録（次回以降の重複排除）
@@ -237,13 +246,28 @@ def run() -> None:
     print("\n=== 完了 ===")
     print(f"  MP3: {mp3_path}")
     print("  RSS: docs/feed.xml")
+    if cleanup_result is not None:
+        cleanup_result.update(stem=timestamp, fresh_media=fresh_media,
+                              duration=duration_sec, urls=[a.url for a in articles],
+                              status=dict(cleanup_status, normal=True,
+                                          production=not bool(test_output_root), seen_saved=True))
 
 
 if __name__ == "__main__":
     debug = "--debug" in sys.argv
     setattr(run, "debug", debug)  # noqa: B010
     try:
-        run()
+        if os.environ.get("NEWS_CLEANUP_NONCE"):
+            cleanup_result = {}
+            run(cleanup_result=cleanup_result)
+            # Evidence generation is deliberately non-fatal to normal delivery.
+            try:
+                from scripts.episode_completion import emit_completion
+                emit_completion(cleanup_result)
+            except Exception as exc:
+                print(f"[cleanup] Evidence unavailable: {type(exc).__name__}")
+        else:
+            run()
     except KeyboardInterrupt:
         sys.exit(0)
     except Exception:  # noqa: BLE001
