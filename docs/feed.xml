@@ -14,7 +14,20 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Sun, 13 Dec 2026 16:52:57 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 17:29:28 +0900</lastBuildDate>
+    <item>
+      <title>ワールド AI ニュース 2026-12-14 17:27:41</title>
+      <link>https://hanedaict.github.io/newspicker/episodes/2026-12-14_172741.mp3</link>
+      <guid isPermaLink="false">https://hanedaict.github.io/newspicker/episodes/2026-12-14_172741.mp3</guid>
+      <pubDate>Mon, 14 Dec 2026 17:29:28 +0900</pubDate>
+      <description>おはようございます。12月14日のワールド AI ニュースです。
+本日は、オープンエーアイが数学上の難問「リーマン予想」などの証明を主張し、12本の論文原稿を公開した衝撃的なニュースや、マイアミで開催中のジー・トゥエンティ・サミットで各国首脳がエーアイ企業のトップに対し、サイバー攻撃への対策を強く求めた動向、さらにエーアイが雇用や賃金、そして日常生活の安全にどのような影響を与えているかといった最新のトピックをお届けします。</description>
+      <enclosure url="https://hanedaict.github.io/newspicker/episodes/2026-12-14_172741.mp3" type="audio/mpeg" length="11110700" />
+      <podcast:transcript url="https://hanedaict.github.io/newspicker/episodes/2026-12-14_172741.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>11:34</itunes:duration>
+      <itunes:summary>おはようございます。12月14日のワールド AI ニュースです。
+本日は、オープンエーアイが数学上の難問「リーマン予想」などの証明を主張し、12本の論文原稿を公開した衝撃的なニュースや、マイアミで開催中のジー・トゥエンティ・サミットで各国首脳がエーアイ企業のトップに対し、サイバー攻撃への対策を強く求めた動向、さらにエーアイが雇用や賃金、そして日常生活の安全にどのような影響を与えているかといった最新のトピックをお届けします。</itunes:summary>
+    </item>
     <item>
       <title>ワールド AI ニュース 2026-12-13 16:50:44</title>
       <link>https://hanedaict.github.io/newspicker/episodes/2026-12-13_165044.mp3</link>
@@ -168,6 +181,5 @@
       <itunes:summary>おはようございます。11月30日のワールド AI ニュースです。
 本日は、エヌビディアのジェンスン・フアン最高経営責任者がアメリカ議会で証言を行うニュースや、オープンエーアイがアップルを相手取り、ハードウェアの機密取得やサプライヤーへの不当な圧力を理由に反訴した話題、さらに数学界を震撼させているエーアイによる難問解決の波など、世界のテック業界の最前線をお届けします。</itunes:summary>
     </item>
-    
   </channel>
 </rss>
