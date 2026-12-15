@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Mon, 14 Dec 2026 17:29:28 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 23:34:11 +0900</lastBuildDate>
+    <item>
+      <title>ワールド AI ニュース 2026-12-15 23:32:25</title>
+      <link>https://hanedaict.github.io/newspicker/episodes/2026-12-15_233225.mp3</link>
+      <guid isPermaLink="false">https://hanedaict.github.io/newspicker/episodes/2026-12-15_233225.mp3</guid>
+      <pubDate>Tue, 15 Dec 2026 23:34:11 +0900</pubDate>
+      <description>おはようございます。12月15日のワールド AI ニュースです。本日は、オープンエーアイが発表したパソコンを直接操作する革新的な新機能「スカイダイブ」や、リアルタイムの視覚・音声対話をさらに進化させた「モス・ライブ 1.1」、さらにメタが著作権問題を回避するために数百万冊の物理的な本をスキャンして学習に利用しようとしている驚きの計画など、最新のトピックをお届けします。</description>
+      <enclosure url="https://hanedaict.github.io/newspicker/episodes/2026-12-15_233225.mp3" type="audio/mpeg" length="10904876" />
+      <podcast:transcript url="https://hanedaict.github.io/newspicker/episodes/2026-12-15_233225.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>11:21</itunes:duration>
+      <itunes:summary>おはようございます。12月15日のワールド AI ニュースです。本日は、オープンエーアイが発表したパソコンを直接操作する革新的な新機能「スカイダイブ」や、リアルタイムの視覚・音声対話をさらに進化させた「モス・ライブ 1.1」、さらにメタが著作権問題を回避するために数百万冊の物理的な本をスキャンして学習に利用しようとしている驚きの計画など、最新のトピックをお届けします。</itunes:summary>
+    </item>
     <item>
       <title>ワールド AI ニュース 2026-12-14 17:27:41</title>
       <link>https://hanedaict.github.io/newspicker/episodes/2026-12-14_172741.mp3</link>
@@ -168,6 +179,5 @@
       <itunes:summary>おはようございます。12月1日のワールド AI ニュースです。
 本日は、エーアイが自ら次世代のエーアイを設計する「アールエスアイ（RSI）」が空論から産業の事実へと変わったという衝撃的な報告や、中国のヂープゥエーアイとテンセントが相次いで発表した最新モデルの驚異的な実力、さらにオープンエーアイがアップルを「元従業員を通じて機密を盗んだ」として反訴した泥沼の法廷闘争など、世界のテック業界を揺るがす最新情報をお届けします。</itunes:summary>
     </item>
-    
   </channel>
 </rss>
