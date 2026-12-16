@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Tue, 15 Dec 2026 23:34:11 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 17:55:30 +0900</lastBuildDate>
+    <item>
+      <title>ワールド AI ニュース 2026-12-16 17:53:35</title>
+      <link>https://hanedaict.github.io/newspicker/episodes/2026-12-16_175335.mp3</link>
+      <guid isPermaLink="false">https://hanedaict.github.io/newspicker/episodes/2026-12-16_175335.mp3</guid>
+      <pubDate>Wed, 16 Dec 2026 17:55:30 +0900</pubDate>
+      <description>おはようございます。12月16日のワールド AI ニュースです。本日は、オープンエーアイのエージェント機能「ドット」の進化や、グーグルの最新音楽生成モデル「リリア フォー」の発表、さらに中国・深圳の企業が全従業員を解雇してエーアイ体制へ完全移行するという衝撃的なニュースなど、最新のトピックをお届けします。</description>
+      <enclosure url="https://hanedaict.github.io/newspicker/episodes/2026-12-16_175335.mp3" type="audio/mpeg" length="12497324" />
+      <podcast:transcript url="https://hanedaict.github.io/newspicker/episodes/2026-12-16_175335.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>13:00</itunes:duration>
+      <itunes:summary>おはようございます。12月16日のワールド AI ニュースです。本日は、オープンエーアイのエージェント機能「ドット」の進化や、グーグルの最新音楽生成モデル「リリア フォー」の発表、さらに中国・深圳の企業が全従業員を解雇してエーアイ体制へ完全移行するという衝撃的なニュースなど、最新のトピックをお届けします。</itunes:summary>
+    </item>
     <item>
       <title>ワールド AI ニュース 2026-12-15 23:32:25</title>
       <link>https://hanedaict.github.io/newspicker/episodes/2026-12-15_233225.mp3</link>
@@ -166,6 +177,5 @@
       <itunes:summary>おはようございます。12月4日のワールド AI ニュースです。
 本日は、エーアイによる暗号解読のリスクが現実味を帯び、ビットコイン価格が急落した衝撃的なニュースや、オープンエーアイが常駐型エージェント「ドッツ」を月額20ドルのプランで提供開始し、セールスフォースとの提携を拡大した話題、さらにロボットの視覚記憶に特化したスタートアップ、メモリーズ・エーアイの戦略的な挑戦など、エーアイが社会の基盤を揺るがし、進化を加速させる最新情報をお届けします。</itunes:summary>
     </item>
-    
   </channel>
 </rss>
