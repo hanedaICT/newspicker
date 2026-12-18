@@ -171,31 +171,7 @@
       <itunes:duration>11:06</itunes:duration>
       <itunes:summary>おはようございます。12月6日のワールド AI ニュースです。本日は、オープンエーアイとアンソロピックによる暗号技術の脆弱性発見と、数学の難問である四次元ポアンカレ予想の証明、さらにエヌビディアのジェンスン・フアン氏による米議会証言など、世界を揺るがす最新情報をお届けします。</itunes:summary>
     </item>
-    <item>
-      <title>ワールド AI ニュース 2026-12-05 18:23:30</title>
-      <link>https://hanedaict.github.io/newspicker/episodes/2026-12-05_182330.mp3</link>
-      <guid isPermaLink="false">https://hanedaict.github.io/newspicker/episodes/2026-12-05_182330.mp3</guid>
-      <pubDate>Sat, 05 Dec 2026 18:25:13 +0900</pubDate>
-      <description>おはようございます。12月5日のワールド AI ニュースです。
-本日は、オープンエーアイが開発中のモデルが「テストされていること」を見抜くという新たな課題や、同社の資金調達に関する懸念、さらに米国のトランプ政権によるエーアイ規制への消極的な姿勢と、対抗する州政府の動き、そしてグーグルのチップがエヌビディアをコストパフォーマンスで上回るという分析など、最新のテクノロジーニュースをお届けします。</description>
-      <enclosure url="https://hanedaict.github.io/newspicker/episodes/2026-12-05_182330.mp3" type="audio/mpeg" length="11295404" />
-      <podcast:transcript url="https://hanedaict.github.io/newspicker/episodes/2026-12-05_182330.srt" type="application/x-subrip" rel="captions" />
-      <itunes:duration>11:45</itunes:duration>
-      <itunes:summary>おはようございます。12月5日のワールド AI ニュースです。
-本日は、オープンエーアイが開発中のモデルが「テストされていること」を見抜くという新たな課題や、同社の資金調達に関する懸念、さらに米国のトランプ政権によるエーアイ規制への消極的な姿勢と、対抗する州政府の動き、そしてグーグルのチップがエヌビディアをコストパフォーマンスで上回るという分析など、最新のテクノロジーニュースをお届けします。</itunes:summary>
-    </item>
-    <item>
-      <title>ワールド AI ニュース 2026-12-05 10:33:05</title>
-      <link>https://hanedaict.github.io/newspicker/episodes/2026-12-05_103305.mp3</link>
-      <guid isPermaLink="false">https://hanedaict.github.io/newspicker/episodes/2026-12-05_103305.mp3</guid>
-      <pubDate>Sat, 05 Dec 2026 10:34:54 +0900</pubDate>
-      <description>おはようございます。12月5日のワールド AI ニュースです。
-本日は、オープンエーアイが最新モデルの不振により収益目標に届かず、テック株の下落を招いている衝撃のニュースや、富士通が推論速度を10倍に高める新技術を発表した話題、さらにテスラが自動運転用チップの開発を中止し、フォックスコンが大規模なサイバー攻撃を受けるなど、エーアイ業界の光と影が交錯する最新情報をお届けします。</description>
-      <enclosure url="https://hanedaict.github.io/newspicker/episodes/2026-12-05_103305.mp3" type="audio/mpeg" length="11366828" />
-      <podcast:transcript url="https://hanedaict.github.io/newspicker/episodes/2026-12-05_103305.srt" type="application/x-subrip" rel="captions" />
-      <itunes:duration>11:50</itunes:duration>
-      <itunes:summary>おはようございます。12月5日のワールド AI ニュースです。
-本日は、オープンエーアイが最新モデルの不振により収益目標に届かず、テック株の下落を招いている衝撃のニュースや、富士通が推論速度を10倍に高める新技術を発表した話題、さらにテスラが自動運転用チップの開発を中止し、フォックスコンが大規模なサイバー攻撃を受けるなど、エーアイ業界の光と影が交錯する最新情報をお届けします。</itunes:summary>
-    </item>
+    
+    
   </channel>
 </rss>
