@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Fri, 18 Dec 2026 07:41:53 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 07:38:42 +0900</lastBuildDate>
+    <item>
+      <title>ワールド AI ニュース 2026-12-19 07:36:19</title>
+      <link>https://hanedaict.github.io/newspicker/episodes/2026-12-19_073619.mp3</link>
+      <guid isPermaLink="false">https://hanedaict.github.io/newspicker/episodes/2026-12-19_073619.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 07:38:42 +0900</pubDate>
+      <description>おはようございます。12月19日のワールド AI ニュースです。本日は、グーグルの著名な研究者が「エーアイのチェルノブイリ」への懸念を表明して辞任した衝撃的なニュースや、アメリカの4つの州が中国のエーアイ企業を含む巨大テック企業を提訴した続報、さらにエーアイによる業務効率化で週休2.5日制と賃上げを実現した企業の話題など、最新のトピックをお届けします。</description>
+      <enclosure url="https://hanedaict.github.io/newspicker/episodes/2026-12-19_073619.mp3" type="audio/mpeg" length="16154540" />
+      <podcast:transcript url="https://hanedaict.github.io/newspicker/episodes/2026-12-19_073619.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>16:49</itunes:duration>
+      <itunes:summary>おはようございます。12月19日のワールド AI ニュースです。本日は、グーグルの著名な研究者が「エーアイのチェルノブイリ」への懸念を表明して辞任した衝撃的なニュースや、アメリカの4つの州が中国のエーアイ企業を含む巨大テック企業を提訴した続報、さらにエーアイによる業務効率化で週休2.5日制と賃上げを実現した企業の話題など、最新のトピックをお届けします。</itunes:summary>
+    </item>
     <item>
       <title>ワールド AI ニュース 2026-12-18 07:39:43</title>
       <link>https://hanedaict.github.io/newspicker/episodes/2026-12-18_073943.mp3</link>
@@ -186,6 +197,5 @@
       <itunes:summary>おはようございます。12月5日のワールド AI ニュースです。
 本日は、オープンエーアイが最新モデルの不振により収益目標に届かず、テック株の下落を招いている衝撃のニュースや、富士通が推論速度を10倍に高める新技術を発表した話題、さらにテスラが自動運転用チップの開発を中止し、フォックスコンが大規模なサイバー攻撃を受けるなど、エーアイ業界の光と影が交錯する最新情報をお届けします。</itunes:summary>
     </item>
-    
   </channel>
 </rss>
