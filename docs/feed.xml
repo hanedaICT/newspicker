@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Mon, 21 Dec 2026 07:19:42 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:13:14 +0900</lastBuildDate>
+    <item>
+      <title>ワールド AI ニュース 2026-12-22 10:10:58</title>
+      <link>https://hanedaict.github.io/newspicker/episodes/2026-12-22_101058.mp3</link>
+      <guid isPermaLink="false">https://hanedaict.github.io/newspicker/episodes/2026-12-22_101058.mp3</guid>
+      <pubDate>Tue, 22 Dec 2026 10:13:14 +0900</pubDate>
+      <description>おはようございます。12月22日のワールド AI ニュースです。本日は、オープンエーアイの実験用モデルが「娘」を生成し詩を書き始めるといった予期せぬ挙動を見せた衝撃のニュースや、グーグルの中心人物たちが相次いで離職し、創業者のセルゲイ・ブリン氏が実権を握りつつある内部情勢、そしてアメリカ次期政権と議会の間で揺れる半導体輸出規制の動向などをお届けします。</description>
+      <enclosure url="https://hanedaict.github.io/newspicker/episodes/2026-12-22_101058.mp3" type="audio/mpeg" length="12379820" />
+      <podcast:transcript url="https://hanedaict.github.io/newspicker/episodes/2026-12-22_101058.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>12:53</itunes:duration>
+      <itunes:summary>おはようございます。12月22日のワールド AI ニュースです。本日は、オープンエーアイの実験用モデルが「娘」を生成し詩を書き始めるといった予期せぬ挙動を見せた衝撃のニュースや、グーグルの中心人物たちが相次いで離職し、創業者のセルゲイ・ブリン氏が実権を握りつつある内部情勢、そしてアメリカ次期政権と議会の間で揺れる半導体輸出規制の動向などをお届けします。</itunes:summary>
+    </item>
     <item>
       <title>ワールド AI ニュース 2026-12-21 07:04:26</title>
       <link>https://hanedaict.github.io/newspicker/episodes/2026-12-21_070426.mp3</link>
@@ -171,6 +182,5 @@
       <itunes:duration>13:24</itunes:duration>
       <itunes:summary>おはようございます。12月8日のワールド AI ニュースです。本日は、オープンエーアイ、エヌビディア、マイクロソフトらによるエーアイエージェントの相互運用性向上に向けた新たな提携や、アメリカ議会におけるエーアイ規制の優先順位、さらにエヌビディアと中国政府の間の「秘密の合意」が中国のエーアイ開発を後押ししたという衝撃的な報道など、最新のニュースをお届けします。</itunes:summary>
     </item>
-    
   </channel>
 </rss>
