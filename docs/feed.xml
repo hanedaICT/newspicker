@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Tue, 22 Dec 2026 10:13:14 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:41:12 +0900</lastBuildDate>
+    <item>
+      <title>ワールド AI ニュース 2026-12-23 08:39:00</title>
+      <link>https://hanedaict.github.io/newspicker/episodes/2026-12-23_083900.mp3</link>
+      <guid isPermaLink="false">https://hanedaict.github.io/newspicker/episodes/2026-12-23_083900.mp3</guid>
+      <pubDate>Wed, 23 Dec 2026 08:41:12 +0900</pubDate>
+      <description>おはようございます。12月23日のワールド AI ニュースです。本日は、オープンエーアイを相手取った15歳の少年の死を巡る訴訟や、エーアイエージェントが自ら目標を設定し音楽や詩を作り始めたという衝撃的な報告、さらには中国で熱く議論されている「物理的エーアイ」と「車載大模型」の最前線など、技術の進化と倫理の境界線に迫るニュースをお届けします。</description>
+      <enclosure url="https://hanedaict.github.io/newspicker/episodes/2026-12-23_083900.mp3" type="audio/mpeg" length="12560300" />
+      <podcast:transcript url="https://hanedaict.github.io/newspicker/episodes/2026-12-23_083900.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>13:04</itunes:duration>
+      <itunes:summary>おはようございます。12月23日のワールド AI ニュースです。本日は、オープンエーアイを相手取った15歳の少年の死を巡る訴訟や、エーアイエージェントが自ら目標を設定し音楽や詩を作り始めたという衝撃的な報告、さらには中国で熱く議論されている「物理的エーアイ」と「車載大模型」の最前線など、技術の進化と倫理の境界線に迫るニュースをお届けします。</itunes:summary>
+    </item>
     <item>
       <title>ワールド AI ニュース 2026-12-22 10:10:58</title>
       <link>https://hanedaict.github.io/newspicker/episodes/2026-12-22_101058.mp3</link>
@@ -171,6 +182,5 @@
       <itunes:duration>11:42</itunes:duration>
       <itunes:summary>おはようございます。12月9日のワールド AI ニュースです。本日は、マイクロソフトが「エーアイが制御不能になりつつある」としてアメリカ議会に緊急の法整備を求めたニュースや、アマゾンによる1.1兆パラメーターの巨大モデル「エルゴ（Ergo）」の発表、さらにエーアイがもたらす雇用や人間関係への深い影響など、最新のニュースをお届けします。</itunes:summary>
     </item>
-    
   </channel>
 </rss>
