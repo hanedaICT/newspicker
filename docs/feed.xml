@@ -171,16 +171,6 @@
       <itunes:duration>11:42</itunes:duration>
       <itunes:summary>おはようございます。12月9日のワールド AI ニュースです。本日は、マイクロソフトが「エーアイが制御不能になりつつある」としてアメリカ議会に緊急の法整備を求めたニュースや、アマゾンによる1.1兆パラメーターの巨大モデル「エルゴ（Ergo）」の発表、さらにエーアイがもたらす雇用や人間関係への深い影響など、最新のニュースをお届けします。</itunes:summary>
     </item>
-    <item>
-      <title>ワールド AI ニュース 2026-12-08 15:23:30</title>
-      <link>https://hanedaict.github.io/newspicker/episodes/2026-12-08_152330.mp3</link>
-      <guid isPermaLink="false">https://hanedaict.github.io/newspicker/episodes/2026-12-08_152330.mp3</guid>
-      <pubDate>Tue, 08 Dec 2026 15:25:35 +0900</pubDate>
-      <description>おはようございます。12月8日のワールド AI ニュースです。本日は、オープンエーアイ、エヌビディア、マイクロソフトらによるエーアイエージェントの相互運用性向上に向けた新たな提携や、アメリカ議会におけるエーアイ規制の優先順位、さらにエヌビディアと中国政府の間の「秘密の合意」が中国のエーアイ開発を後押ししたという衝撃的な報道など、最新のニュースをお届けします。</description>
-      <enclosure url="https://hanedaict.github.io/newspicker/episodes/2026-12-08_152330.mp3" type="audio/mpeg" length="12880940" />
-      <podcast:transcript url="https://hanedaict.github.io/newspicker/episodes/2026-12-08_152330.srt" type="application/x-subrip" rel="captions" />
-      <itunes:duration>13:24</itunes:duration>
-      <itunes:summary>おはようございます。12月8日のワールド AI ニュースです。本日は、オープンエーアイ、エヌビディア、マイクロソフトらによるエーアイエージェントの相互運用性向上に向けた新たな提携や、アメリカ議会におけるエーアイ規制の優先順位、さらにエヌビディアと中国政府の間の「秘密の合意」が中国のエーアイ開発を後押ししたという衝撃的な報道など、最新のニュースをお届けします。</itunes:summary>
-    </item>
+    
   </channel>
 </rss>
