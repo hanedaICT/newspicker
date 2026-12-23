@@ -171,16 +171,6 @@
       <itunes:duration>13:05</itunes:duration>
       <itunes:summary>おはようございます。12月11日のワールド AI ニュースです。本日は、アンソロピックのダリオ・アモデイ最高経営責任者がタイム誌の「パーソン・オブ・ザ・イヤー」に選出されたニュースや、中国のギンガツウヨウが発表した全サイズ二足歩行ロボット、さらにエーアイが教育現場を根本から変えようとしている最新動向をお届けします。</itunes:summary>
     </item>
-    <item>
-      <title>ワールド AI ニュース 2026-12-10 17:04:45</title>
-      <link>https://hanedaict.github.io/newspicker/episodes/2026-12-10_170445.mp3</link>
-      <guid isPermaLink="false">https://hanedaict.github.io/newspicker/episodes/2026-12-10_170445.mp3</guid>
-      <pubDate>Thu, 10 Dec 2026 17:06:52 +0900</pubDate>
-      <description>おはようございます。12月10日のワールド AI ニュースです。本日は、日本国内でのチャットジーピーティー利用者の激増と暴力防止に向けた新たな安全策、さらにエーアイが日本のアイティー業界の多重下請け構造や新薬開発のあり方を根底から変えようとしている最新ニュースをお届けします。</description>
-      <enclosure url="https://hanedaict.github.io/newspicker/episodes/2026-12-10_170445.mp3" type="audio/mpeg" length="12384428" />
-      <podcast:transcript url="https://hanedaict.github.io/newspicker/episodes/2026-12-10_170445.srt" type="application/x-subrip" rel="captions" />
-      <itunes:duration>12:53</itunes:duration>
-      <itunes:summary>おはようございます。12月10日のワールド AI ニュースです。本日は、日本国内でのチャットジーピーティー利用者の激増と暴力防止に向けた新たな安全策、さらにエーアイが日本のアイティー業界の多重下請け構造や新薬開発のあり方を根底から変えようとしている最新ニュースをお届けします。</itunes:summary>
-    </item>
+    
   </channel>
 </rss>
