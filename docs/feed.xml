@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Wed, 23 Dec 2026 08:41:12 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:40:13 +0900</lastBuildDate>
+    <item>
+      <title>ワールド AI ニュース 2026-12-24 08:38:28</title>
+      <link>https://hanedaict.github.io/newspicker/episodes/2026-12-24_083828.mp3</link>
+      <guid isPermaLink="false">https://hanedaict.github.io/newspicker/episodes/2026-12-24_083828.mp3</guid>
+      <pubDate>Thu, 24 Dec 2026 08:40:13 +0900</pubDate>
+      <description>おはようございます。12月24日のワールド AI ニュースです。本日は、オープンエーアイが発表したサイバーセキュリティ特化型モデルやロボット操作の最新成果、アンソロピックによる「戒律」を伴う最新モデルの公開、そして半導体市場や企業の雇用を揺るがす大きな地殻変動についてお伝えします。</description>
+      <enclosure url="https://hanedaict.github.io/newspicker/episodes/2026-12-24_083828.mp3" type="audio/mpeg" length="10573484" />
+      <podcast:transcript url="https://hanedaict.github.io/newspicker/episodes/2026-12-24_083828.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>11:00</itunes:duration>
+      <itunes:summary>おはようございます。12月24日のワールド AI ニュースです。本日は、オープンエーアイが発表したサイバーセキュリティ特化型モデルやロボット操作の最新成果、アンソロピックによる「戒律」を伴う最新モデルの公開、そして半導体市場や企業の雇用を揺るがす大きな地殻変動についてお伝えします。</itunes:summary>
+    </item>
     <item>
       <title>ワールド AI ニュース 2026-12-23 08:39:00</title>
       <link>https://hanedaict.github.io/newspicker/episodes/2026-12-23_083900.mp3</link>
@@ -171,6 +182,5 @@
       <itunes:duration>12:53</itunes:duration>
       <itunes:summary>おはようございます。12月10日のワールド AI ニュースです。本日は、日本国内でのチャットジーピーティー利用者の激増と暴力防止に向けた新たな安全策、さらにエーアイが日本のアイティー業界の多重下請け構造や新薬開発のあり方を根底から変えようとしている最新ニュースをお届けします。</itunes:summary>
     </item>
-    
   </channel>
 </rss>
