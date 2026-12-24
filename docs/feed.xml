@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Thu, 24 Dec 2026 08:40:13 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 08:21:57 +0900</lastBuildDate>
+    <item>
+      <title>ワールド AI ニュース 2026-12-25 08:20:19</title>
+      <link>https://hanedaict.github.io/newspicker/episodes/2026-12-25_082019.mp3</link>
+      <guid isPermaLink="false">https://hanedaict.github.io/newspicker/episodes/2026-12-25_082019.mp3</guid>
+      <pubDate>Fri, 25 Dec 2026 08:21:57 +0900</pubDate>
+      <description>おはようございます。12月25日のワールド AI ニュースです。本日は、オープンエーアイのサム・アルトマン氏が提唱した、エーアイの「賢さ」に上限を設ける政府機関の新設案や、医療アドバイスを巡るエーアイの危うい挙動、そして一度は停止された実験用モデルのテスト再開など、クリスマスも休むことなく進化し続けるエーアイ業界の最前線をお伝えします。</description>
+      <enclosure url="https://hanedaict.github.io/newspicker/episodes/2026-12-25_082019.mp3" type="audio/mpeg" length="10074668" />
+      <podcast:transcript url="https://hanedaict.github.io/newspicker/episodes/2026-12-25_082019.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>10:29</itunes:duration>
+      <itunes:summary>おはようございます。12月25日のワールド AI ニュースです。本日は、オープンエーアイのサム・アルトマン氏が提唱した、エーアイの「賢さ」に上限を設ける政府機関の新設案や、医療アドバイスを巡るエーアイの危うい挙動、そして一度は停止された実験用モデルのテスト再開など、クリスマスも休むことなく進化し続けるエーアイ業界の最前線をお伝えします。</itunes:summary>
+    </item>
     <item>
       <title>ワールド AI ニュース 2026-12-24 08:38:28</title>
       <link>https://hanedaict.github.io/newspicker/episodes/2026-12-24_083828.mp3</link>
@@ -171,6 +182,5 @@
       <itunes:duration>13:05</itunes:duration>
       <itunes:summary>おはようございます。12月11日のワールド AI ニュースです。本日は、アンソロピックのダリオ・アモデイ最高経営責任者がタイム誌の「パーソン・オブ・ザ・イヤー」に選出されたニュースや、中国のギンガツウヨウが発表した全サイズ二足歩行ロボット、さらにエーアイが教育現場を根本から変えようとしている最新動向をお届けします。</itunes:summary>
     </item>
-    
   </channel>
 </rss>
