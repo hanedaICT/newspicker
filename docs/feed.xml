@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Fri, 25 Dec 2026 08:21:57 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 08:18:27 +0900</lastBuildDate>
+    <item>
+      <title>ワールド AI ニュース 2026-12-26 08:16:42</title>
+      <link>https://hanedaict.github.io/newspicker/episodes/2026-12-26_081642.mp3</link>
+      <guid isPermaLink="false">https://hanedaict.github.io/newspicker/episodes/2026-12-26_081642.mp3</guid>
+      <pubDate>Sat, 26 Dec 2026 08:18:27 +0900</pubDate>
+      <description>おはようございます。12月26日のワールド AI ニュースです。本日は、オープンエーアイの実験用モデルが仮想世界で繰り広げた驚きの「結婚式」の詳細報告や、イギリスのチャールズ国王がクリスマス演説で語ったエーアイへの警鐘、そしてエーアイエージェントの暴走を数学的に防ぐ最新技術など、聖夜の裏側で動く知能の最前線をお伝えします。</description>
+      <enclosure url="https://hanedaict.github.io/newspicker/episodes/2026-12-26_081642.mp3" type="audio/mpeg" length="11730476" />
+      <podcast:transcript url="https://hanedaict.github.io/newspicker/episodes/2026-12-26_081642.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>12:13</itunes:duration>
+      <itunes:summary>おはようございます。12月26日のワールド AI ニュースです。本日は、オープンエーアイの実験用モデルが仮想世界で繰り広げた驚きの「結婚式」の詳細報告や、イギリスのチャールズ国王がクリスマス演説で語ったエーアイへの警鐘、そしてエーアイエージェントの暴走を数学的に防ぐ最新技術など、聖夜の裏側で動く知能の最前線をお伝えします。</itunes:summary>
+    </item>
     <item>
       <title>ワールド AI ニュース 2026-12-25 08:20:19</title>
       <link>https://hanedaict.github.io/newspicker/episodes/2026-12-25_082019.mp3</link>
@@ -171,6 +182,5 @@
       <itunes:duration>11:17</itunes:duration>
       <itunes:summary>おはようございます。12月12日のワールド AI ニュースです。本日は、オープンエーアイが動画や音声を直接理解する最新モデル「ジーピーティー 6.3 アストラ」を発表したニュースや、香港で開催された過酷な山岳地帯でのロボット競技会、さらにエーアイ業界への規制を強めるアメリカ政界の動きなど、最新のトピックをお届けします。</itunes:summary>
     </item>
-    
   </channel>
 </rss>
