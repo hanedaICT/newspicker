@@ -103,12 +103,9 @@ class RetryableExceptionTests(unittest.TestCase):
 
 
 class BuildTtsPromptTests(unittest.TestCase):
-    def test_contains_request_id_persona_and_clean_script(self) -> None:
-        prompt = _build_tts_prompt("abc123", "PERSONA\n", "今日のニュースです。")
-
-        self.assertTrue(
-            prompt.startswith("[request_id=abc123]\nPERSONA\n今日のニュースです。")
-        )
+    def test_sends_only_request_id_and_clean_script(self) -> None:
+        prompt = _build_tts_prompt("abc123", "今日のニュースです。")
+        self.assertEqual(prompt, "[request_id=abc123]\n今日のニュースです。")
 
 
 class PcmToWavBytesTests(unittest.TestCase):
