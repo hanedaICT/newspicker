@@ -210,9 +210,9 @@ def _sanitize_text_for_tts(text: str) -> str:
     return " ".join(text.split())
 
 
-def _build_tts_prompt(request_id: str, persona_instruction: str, clean_script: str) -> str:
-    """TTS API に送信する完全なプロンプトを リクエストID 付きで組み立てる。"""
-    return f"[request_id={request_id}]\n{persona_instruction}{clean_script}"
+def _build_tts_prompt(request_id: str, clean_script: str) -> str:
+    """指示文や台本見出しの読み上げを防ぐため、IDと整形済み本文だけを送る。"""
+    return f"[request_id={request_id}]\n{clean_script}"
 
 
 def synthesize(script: str, output_path: str, meta_path: str = "config/podcast_meta.yml", debug: bool = False, output_format: str = "mp3") -> str:
@@ -220,15 +220,8 @@ def synthesize(script: str, output_path: str, meta_path: str = "config/podcast_m
     meta = _load_meta(meta_path)
     tts_model = meta.get("tts_model", "gemini-3.1-flash-tts-preview")
     voice_name = meta.get("voice", "Kore")
-    title = meta.get("title", "ニュース")
-    category = meta.get("category", "Technology")
-    short_title = meta.get("short_title", title)
     api_key = os.environ["GEMINI_API_KEY"]
 
-    persona_instruction = meta.get(
-        "persona_instruction",
-        "指示: {short_title} の明るく情熱的なラジオパーソナリティとして、はつらつと感情を込めて日本語で読み上げてください。指示内容は読み上げず、以下の台本部分のみを音声にしてください。\n\n---\n台本:\n",
-    ).format(title=title, category=category, short_title=short_title)
     client = genai.Client(
         api_key=api_key,
         http_options=types.HttpOptions(
@@ -255,14 +248,10 @@ def synthesize(script: str, output_path: str, meta_path: str = "config/podcast_m
         attempt_started = time.perf_counter()
         print(f"[voice] API START attempt={attempt}", flush=True)
         try:
-            # リクエストごとに一意のIDを persona_instruction 内に含めることで、
-            # 同一台本テキストでもリクエスト全体の一意性を保証し、
-            # API側のキャッシュ/重複検出による400エラーを回避する。
-            # persona_instruction は「読み上げないで」と指示されている部分なので、
-            # このIDが音声として出力されることはない。
+            # 再試行ごとに新しいリクエストIDを発行する。
             request_id = uuid.uuid4().hex[:12]
             last_request_id = request_id
-            tts_prompt = _build_tts_prompt(request_id, persona_instruction, clean_script)
+            tts_prompt = _build_tts_prompt(request_id, clean_script)
             if debug:
                 # 実際に送信される完全なプロンプトをファイルに保存する（試行ごと）
                 debug_prompt_path = output_path + ".tts_prompt.txt"
