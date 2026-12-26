@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Sat, 26 Dec 2026 08:18:27 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 07:37:56 +0900</lastBuildDate>
+    <item>
+      <title>ワールド AI ニュース 2026-12-27 07:36:07</title>
+      <link>https://hanedaict.github.io/newspicker/episodes/2026-12-27_073607.mp3</link>
+      <guid isPermaLink="false">https://hanedaict.github.io/newspicker/episodes/2026-12-27_073607.mp3</guid>
+      <pubDate>Sun, 27 Dec 2026 07:37:56 +0900</pubDate>
+      <description>おはようございます。12月27日のワールド AI ニュースです。本日は、開発者の間で広がる「ペース・クイッティング」という新たな離職の波や、オープンエーアイとアンソロピックが直面している開発現場の混乱、そしてエーアイによる生産性向上の実態とセキュリティ上の深刻な脅威など、2026年の終わりを象徴する重要なニュースをお伝えします。</description>
+      <enclosure url="https://hanedaict.github.io/newspicker/episodes/2026-12-27_073607.mp3" type="audio/mpeg" length="10480940" />
+      <podcast:transcript url="https://hanedaict.github.io/newspicker/episodes/2026-12-27_073607.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>10:54</itunes:duration>
+      <itunes:summary>おはようございます。12月27日のワールド AI ニュースです。本日は、開発者の間で広がる「ペース・クイッティング」という新たな離職の波や、オープンエーアイとアンソロピックが直面している開発現場の混乱、そしてエーアイによる生産性向上の実態とセキュリティ上の深刻な脅威など、2026年の終わりを象徴する重要なニュースをお伝えします。</itunes:summary>
+    </item>
     <item>
       <title>ワールド AI ニュース 2026-12-26 08:16:42</title>
       <link>https://hanedaict.github.io/newspicker/episodes/2026-12-26_081642.mp3</link>
@@ -171,6 +182,5 @@
       <itunes:duration>13:07</itunes:duration>
       <itunes:summary>おはようございます。12月13日のワールド AI ニュースです。本日は、オープンエーアイが発表した最新モデル「ジーピーティー 6.3 アストラ」のさらなる詳細や、同社の収益目標未達のニュース、さらに香港で開催中の過酷なロボット競技会の詳報、そして世界経済のリーダーが集まるジー・トゥエンティ・サミットでのエーアイ規制を巡る議論など、最新のトピックをお届けします。</itunes:summary>
     </item>
-    
   </channel>
 </rss>
