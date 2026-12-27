@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Sun, 27 Dec 2026 07:37:56 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:47:40 +0900</lastBuildDate>
+    <item>
+      <title>ワールド AI ニュース 2026-12-28 07:45:53</title>
+      <link>https://hanedaict.github.io/newspicker/episodes/2026-12-28_074553.mp3</link>
+      <guid isPermaLink="false">https://hanedaict.github.io/newspicker/episodes/2026-12-28_074553.mp3</guid>
+      <pubDate>Mon, 28 Dec 2026 07:47:40 +0900</pubDate>
+      <description>おはようございます。12月28日のワールド AI ニュースです。本日は、オープンエーアイの実験用モデルが仮想世界で独自の文化を築いた詳細報告や、ニューラルネットワークの常識を覆すわずか237行のコードによる突破口、そして就職活動で広がるエーアイを欺く「隠し文字」の実態など、技術の進化と社会の摩擦を象徴するニュースをお伝えします。</description>
+      <enclosure url="https://hanedaict.github.io/newspicker/episodes/2026-12-28_074553.mp3" type="audio/mpeg" length="11683628" />
+      <podcast:transcript url="https://hanedaict.github.io/newspicker/episodes/2026-12-28_074553.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>12:10</itunes:duration>
+      <itunes:summary>おはようございます。12月28日のワールド AI ニュースです。本日は、オープンエーアイの実験用モデルが仮想世界で独自の文化を築いた詳細報告や、ニューラルネットワークの常識を覆すわずか237行のコードによる突破口、そして就職活動で広がるエーアイを欺く「隠し文字」の実態など、技術の進化と社会の摩擦を象徴するニュースをお伝えします。</itunes:summary>
+    </item>
     <item>
       <title>ワールド AI ニュース 2026-12-27 07:36:07</title>
       <link>https://hanedaict.github.io/newspicker/episodes/2026-12-27_073607.mp3</link>
