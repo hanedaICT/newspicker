@@ -1,22 +1,22 @@
 {
   "https://techcrunch.com/category/artificial-intelligence/feed/": {
     "fail_count": 0,
-    "last_success": "2026-09-20T08:13:01.964061+00:00",
+    "last_success": "2026-12-27T09:53:07.994609+00:00",
     "name": "TechCrunch AI"
   },
   "https://www.technologyreview.com/topic/artificial-intelligence/feed": {
     "fail_count": 0,
-    "last_success": "2026-09-20T08:13:01.964061+00:00",
+    "last_success": "2026-12-27T09:53:07.994609+00:00",
     "name": "MIT Technology Review AI"
   },
   "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml": {
     "fail_count": 0,
-    "last_success": "2026-09-20T08:13:01.964061+00:00",
+    "last_success": "2026-12-27T09:53:07.994609+00:00",
     "name": "The Verge AI"
   },
   "https://feeds.arstechnica.com/arstechnica/technology-lab": {
     "fail_count": 0,
-    "last_success": "2026-09-20T08:13:01.964061+00:00",
+    "last_success": "2026-12-27T09:53:07.994609+00:00",
     "name": "Ars Technica AI"
   },
   "https://ledge.ai/feed": {
@@ -27,12 +27,12 @@
   },
   "https://ainow.ai/feed/": {
     "fail_count": 0,
-    "last_success": "2026-09-20T08:13:01.964061+00:00",
+    "last_success": "2026-12-27T09:53:07.994609+00:00",
     "name": "AINOW"
   },
   "https://rss.itmedia.co.jp/rss/2.0/news_bursts.xml": {
     "fail_count": 0,
-    "last_success": "2026-09-20T08:13:01.964061+00:00",
+    "last_success": "2026-12-27T09:53:07.994609+00:00",
     "name": "ITmedia NEWS"
   },
   "https://zenn.dev/topics/machinelearning/feed": {
@@ -60,17 +60,18 @@
   },
   "https://www.qbitai.com/feed": {
     "fail_count": 0,
-    "last_success": "2026-09-20T08:13:01.964061+00:00",
+    "last_success": "2026-12-27T09:53:07.994609+00:00",
     "name": "量子位 (QbitAI)"
   },
   "https://www.theguardian.com/technology/artificialintelligenceai/rss": {
-    "fail_count": 0,
+    "fail_count": 1,
     "last_success": "2026-09-20T08:13:01.964061+00:00",
-    "name": "The Guardian - Artificial Intelligence"
+    "name": "The Guardian - Artificial Intelligence",
+    "last_failure": "2026-12-27T09:53:07.994609+00:00"
   },
   "https://www.wired.com/feed/tag/ai/latest/rss": {
     "fail_count": 0,
-    "last_success": "2026-09-20T08:13:01.964061+00:00",
+    "last_success": "2026-12-27T09:53:07.994609+00:00",
     "name": "Wired - AI"
   },
   "https://rsshub.app/jiqizhixin/index": {
@@ -81,17 +82,18 @@
   },
   "https://xtech.nikkei.com/rss/xtech-it.rdf": {
     "fail_count": 0,
-    "last_success": "2026-09-20T08:13:01.964061+00:00",
+    "last_success": "2026-12-27T09:53:07.994609+00:00",
     "name": "Nikkei Cross Tech (xTECH) - IT"
   },
   "https://www.leiphone.com/feed": {
-    "fail_count": 0,
+    "fail_count": 1,
     "last_success": "2026-09-20T08:13:01.964061+00:00",
-    "name": "雷锋网 (Leiphone)"
+    "name": "雷锋网 (Leiphone)",
+    "last_failure": "2026-12-27T09:53:07.994609+00:00"
   },
   "https://www.tmtpost.com/rss.xml": {
     "fail_count": 0,
-    "last_success": "2026-09-20T08:13:01.964061+00:00",
+    "last_success": "2026-12-27T09:53:07.994609+00:00",
     "name": "钛媒体 (TMTPost)"
   },
   "https://rsshub.app/jiqizhixin": {
@@ -102,7 +104,7 @@
   },
   "https://ai.watch.impress.co.jp/data/rss/1.0/aiw/feed.rdf": {
     "fail_count": 0,
-    "last_success": "2026-09-20T08:13:01.964061+00:00",
+    "last_success": "2026-12-27T09:53:07.994609+00:00",
     "name": "AI Watch"
   },
   "https://www.jiqizhixin.com/rss`)": {
@@ -119,7 +121,7 @@
   },
   "https://www.tmtpost.com/rss": {
     "fail_count": 0,
-    "last_success": "2026-09-20T08:13:01.964061+00:00",
+    "last_success": "2026-12-27T09:53:07.994609+00:00",
     "name": "钛媒体 (TMTPost)"
   },
   "https://www.jiqizhixin.com/rss`.": {
@@ -148,7 +150,7 @@
   },
   "https://decemberpei.cyou/rssbox/wechat-jiqizhixin.xml": {
     "fail_count": 0,
-    "last_success": "2026-09-20T08:13:01.964061+00:00",
+    "last_success": "2026-12-27T09:53:07.994609+00:00",
     "name": "机器之心 (Machine Heart)"
   },
   "https://36kr.com/feed-newsflash": {
@@ -201,17 +203,19 @@
   },
   "https://www.zdnet.com/topic/artificial-intelligence/rss.xml": {
     "fail_count": 0,
-    "last_success": "2026-09-20T08:13:01.964061+00:00",
+    "last_success": "2026-12-27T09:53:07.994609+00:00",
     "name": "ZDNet - Artificial Intelligence"
   },
   "https://venturebeat.com/category/ai/feed/": {
-    "fail_count": 0,
+    "fail_count": 1,
     "last_success": "2026-09-20T08:13:46.033173+00:00",
-    "name": "VentureBeat AI"
+    "name": "VentureBeat AI",
+    "last_failure": "2026-12-27T09:53:07.994609+00:00"
   },
   "https://rsshub.app/36kr/news": {
-    "fail_count": 0,
+    "fail_count": 1,
     "last_success": "2026-09-20T08:14:33.660052+00:00",
-    "name": "36Kr"
+    "name": "36Kr",
+    "last_failure": "2026-12-27T09:53:07.994609+00:00"
   }
 }
