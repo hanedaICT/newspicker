@@ -1,0 +1,50 @@
+name: Podcast Audio Review
+on:
+  workflow_run:
+    workflows: ["Daily AI Podcast"]
+    branches: [master]
+    types: [completed]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  review:
+    if: >-
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.event == 'schedule' &&
+      github.event.workflow_run.head_repository.full_name == github.repository &&
+      github.event.workflow_run.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      SOURCE_RUN: ${{ github.event.workflow_run.id }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            scripts
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v5
+        with:
+          name: tts-diagnostic-audio
+          path: ${{ runner.temp }}/daily-audio
+          github-token: ${{ github.token }}
+          run-id: ${{ github.event.workflow_run.id }}
+      - name: Inspect local WAVs
+        timeout-minutes: 9
+        run: |
+          set -eu
+          command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+          python -m pip install pywhispercpp==1.5.1 numpy==2.3.5 requests
+          curl -fsSL --max-time 120 https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-base.bin -o "$RUNNER_TEMP/ggml-base.bin"
+          python scripts/check_episode.py "$RUNNER_TEMP/daily-audio" "$RUNNER_TEMP/ggml-base.bin" "$RUNNER_TEMP/review.json"
+      - name: Report once
+        if: ${{ !cancelled() }}
+        env:
+          PYTHONPATH: ${{ github.workspace }}
+          NOTIFY: ${{ vars.AUDIO_REVIEW_NOTIFY == 'true' && github.run_attempt == 1 }}
+          DISCORD_WEBHOOK_URL: ${{ vars.AUDIO_REVIEW_NOTIFY == 'true' && github.run_attempt == 1 && secrets.DISCORD_WEBHOOK_URL || '' }}
+        run: python scripts/report_episode.py "$RUNNER_TEMP/review.json"
