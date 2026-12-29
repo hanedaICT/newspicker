@@ -3,12 +3,12 @@ from pathlib import Path
 import argparse, hashlib, re, subprocess, unicodedata
 from difflib import SequenceMatcher
 
-MODEL_SHA256 = '60ed5bc3dd14eea856493d334349b405782ddcaf0028d4b5df4088345fba2efe'
+MODEL_SHA256 = '1be3a9b2063867b937e64e2ec7483364a79917e157fa98c5d94b5c1fffea987b'
 ALERT, REVIEW, NONE, UNKNOWN = '指示文混入の疑い', '冒頭要確認', '該当兆候なし', '判定不能'
 
 def normalize(s):
     text = re.sub(r'[\W_]', '', unicodedata.normalize('NFKC',s).lower())
-    return text.replace('エーアイ', 'ai').replace('ウォッチ', 'watch')
+    return text.replace('エーアイ', 'ai').replace('ウォッチ', 'watch').replace('アイティー', 'it')
 
 def judge(script, heard):
     expected, actual = normalize(script)[:180], normalize(heard)
