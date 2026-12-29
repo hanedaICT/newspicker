@@ -169,16 +169,6 @@
       <itunes:duration>13:00</itunes:duration>
       <itunes:summary>おはようございます。12月16日のワールド AI ニュースです。本日は、オープンエーアイのエージェント機能「ドット」の進化や、グーグルの最新音楽生成モデル「リリア フォー」の発表、さらに中国・深圳の企業が全従業員を解雇してエーアイ体制へ完全移行するという衝撃的なニュースなど、最新のトピックをお届けします。</itunes:summary>
     </item>
-    <item>
-      <title>ワールド AI ニュース 2026-12-15 23:32:25</title>
-      <link>https://hanedaict.github.io/newspicker/episodes/2026-12-15_233225.mp3</link>
-      <guid isPermaLink="false">https://hanedaict.github.io/newspicker/episodes/2026-12-15_233225.mp3</guid>
-      <pubDate>Tue, 15 Dec 2026 23:34:11 +0900</pubDate>
-      <description>おはようございます。12月15日のワールド AI ニュースです。本日は、オープンエーアイが発表したパソコンを直接操作する革新的な新機能「スカイダイブ」や、リアルタイムの視覚・音声対話をさらに進化させた「モス・ライブ 1.1」、さらにメタが著作権問題を回避するために数百万冊の物理的な本をスキャンして学習に利用しようとしている驚きの計画など、最新のトピックをお届けします。</description>
-      <enclosure url="https://hanedaict.github.io/newspicker/episodes/2026-12-15_233225.mp3" type="audio/mpeg" length="10904876" />
-      <podcast:transcript url="https://hanedaict.github.io/newspicker/episodes/2026-12-15_233225.srt" type="application/x-subrip" rel="captions" />
-      <itunes:duration>11:21</itunes:duration>
-      <itunes:summary>おはようございます。12月15日のワールド AI ニュースです。本日は、オープンエーアイが発表したパソコンを直接操作する革新的な新機能「スカイダイブ」や、リアルタイムの視覚・音声対話をさらに進化させた「モス・ライブ 1.1」、さらにメタが著作権問題を回避するために数百万冊の物理的な本をスキャンして学習に利用しようとしている驚きの計画など、最新のトピックをお届けします。</itunes:summary>
-    </item>
+    
   </channel>
 </rss>
