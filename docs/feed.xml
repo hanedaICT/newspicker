@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Mon, 28 Dec 2026 07:47:40 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 11:10:32 +0900</lastBuildDate>
+    <item>
+      <title>ワールド AI ニュース 2026-12-29 11:08:11</title>
+      <link>https://hanedaict.github.io/newspicker/episodes/2026-12-29_110811.mp3</link>
+      <guid isPermaLink="false">https://hanedaict.github.io/newspicker/episodes/2026-12-29_110811.mp3</guid>
+      <pubDate>Tue, 29 Dec 2026 11:10:32 +0900</pubDate>
+      <description>おはようございます。12月29日のワールド AI ニュースです。本日は、オープンエーアイが数学の難問「BSD予想」を完全に証明したとする驚きの報告や、エヌビディアのジェンスン・フアン氏のスキャンダルが絡むシンガポールでの半導体密輸事件、そしてエーアイに精神的な救いや科学的発見を求める「エーアイ・サイコーシス」と呼ばれる現象など、技術の進化が社会や個人の精神に及ぼす最新ニュースをお伝えします。</description>
+      <enclosure url="https://hanedaict.github.io/newspicker/episodes/2026-12-29_110811.mp3" type="audio/mpeg" length="11315372" />
+      <podcast:transcript url="https://hanedaict.github.io/newspicker/episodes/2026-12-29_110811.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>11:47</itunes:duration>
+      <itunes:summary>おはようございます。12月29日のワールド AI ニュースです。本日は、オープンエーアイが数学の難問「BSD予想」を完全に証明したとする驚きの報告や、エヌビディアのジェンスン・フアン氏のスキャンダルが絡むシンガポールでの半導体密輸事件、そしてエーアイに精神的な救いや科学的発見を求める「エーアイ・サイコーシス」と呼ばれる現象など、技術の進化が社会や個人の精神に及ぼす最新ニュースをお伝えします。</itunes:summary>
+    </item>
     <item>
       <title>ワールド AI ニュース 2026-12-28 07:45:53</title>
       <link>https://hanedaict.github.io/newspicker/episodes/2026-12-28_074553.mp3</link>
@@ -169,7 +180,5 @@
       <itunes:duration>11:21</itunes:duration>
       <itunes:summary>おはようございます。12月15日のワールド AI ニュースです。本日は、オープンエーアイが発表したパソコンを直接操作する革新的な新機能「スカイダイブ」や、リアルタイムの視覚・音声対話をさらに進化させた「モス・ライブ 1.1」、さらにメタが著作権問題を回避するために数百万冊の物理的な本をスキャンして学習に利用しようとしている驚きの計画など、最新のトピックをお届けします。</itunes:summary>
     </item>
-    
-    
   </channel>
 </rss>
