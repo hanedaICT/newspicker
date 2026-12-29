@@ -39,8 +39,8 @@ jobs:
           set -eu
           command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
           python -m pip install pywhispercpp==1.5.1 numpy==2.3.5 requests
-          curl -fsSL --max-time 120 https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-base.bin -o "$RUNNER_TEMP/ggml-base.bin"
-          python scripts/check_episode.py "$RUNNER_TEMP/daily-audio" "$RUNNER_TEMP/ggml-base.bin" "$RUNNER_TEMP/review.json"
+          curl -fsSL --max-time 120 https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-small.bin -o "$RUNNER_TEMP/ggml-small.bin"
+          python scripts/check_episode.py "$RUNNER_TEMP/daily-audio" "$RUNNER_TEMP/ggml-small.bin" "$RUNNER_TEMP/review.json"
       - name: Report once
         if: ${{ !cancelled() }}
         env:
