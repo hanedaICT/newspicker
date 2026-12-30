@@ -2,8 +2,8 @@ name: Daily AI Podcast
 
 on:
   schedule:
-    # 毎朝 4:00 JST = UTC 19:00 (前日)
-    - cron: '0 19 * * *'
+    # 毎朝 3:47 JST = UTC 18:47 (前日)
+    - cron: '47 18 * * *'
   workflow_dispatch:  # 手動実行可能
 
 concurrency:
