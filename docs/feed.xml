@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Thu, 31 Dec 2026 09:06:02 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 08:56:50 +0900</lastBuildDate>
+    <item>
+      <title>ワールド AI ニュース 2027-01-01 08:55:06</title>
+      <link>https://hanedaict.github.io/newspicker/episodes/2027-01-01_085506.mp3</link>
+      <guid isPermaLink="false">https://hanedaict.github.io/newspicker/episodes/2027-01-01_085506.mp3</guid>
+      <pubDate>Fri, 01 Jan 2027 08:56:50 +0900</pubDate>
+      <description>おはようございます。1月1日のワールド AI ニュースです。本日は、グーグルが子供向けのエーアイ導入で直面している10億ドルの誤算や、本日ニューヨーク州で施行される強力なエーアイ安全性法、そして激動の2026年を象徴するセキュリティ災害とエネルギー問題の総括を中心にお伝えします。</description>
+      <enclosure url="https://hanedaict.github.io/newspicker/episodes/2027-01-01_085506.mp3" type="audio/mpeg" length="11225516" />
+      <podcast:transcript url="https://hanedaict.github.io/newspicker/episodes/2027-01-01_085506.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>11:41</itunes:duration>
+      <itunes:summary>おはようございます。1月1日のワールド AI ニュースです。本日は、グーグルが子供向けのエーアイ導入で直面している10億ドルの誤算や、本日ニューヨーク州で施行される強力なエーアイ安全性法、そして激動の2026年を象徴するセキュリティ災害とエネルギー問題の総括を中心にお伝えします。</itunes:summary>
+    </item>
     <item>
       <title>ワールド AI ニュース 2026-12-31 09:04:12</title>
       <link>https://hanedaict.github.io/newspicker/episodes/2026-12-31_090412.mp3</link>
@@ -169,7 +180,5 @@
       <itunes:duration>15:20</itunes:duration>
       <itunes:summary>おはようございます。12月18日のワールド AI ニュースです。本日は、オープンエーアイが発表したパソコンのリアルタイム操作機能「スカイダイブ」が具身知能の世界にもたらした衝撃や、アメリカの4つの州が巨大エーアイ企業を提訴したニュース、さらにエーアイエージェントがわずか11分で未知の脆弱性を発見し悪用したサイバー攻撃の実態など、最新のトピックをお届けします。</itunes:summary>
     </item>
-    
-    
   </channel>
 </rss>
