@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Wed, 30 Dec 2026 09:05:29 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:06:02 +0900</lastBuildDate>
+    <item>
+      <title>ワールド AI ニュース 2026-12-31 09:04:12</title>
+      <link>https://hanedaict.github.io/newspicker/episodes/2026-12-31_090412.mp3</link>
+      <guid isPermaLink="false">https://hanedaict.github.io/newspicker/episodes/2026-12-31_090412.mp3</guid>
+      <pubDate>Thu, 31 Dec 2026 09:06:02 +0900</pubDate>
+      <description>おはようございます。12月31日のワールド AI ニュースです。本日は、グーグルの最新モデルであるジェミニ 4のコード流出事件に連邦捜査局、エフビーアイが介入したニュースや、ソニーがプレイステーション利用者のデータを無断でエーアイ学習に利用していた疑い、そして2026年という激動の一年を振り返る総括を中心にお伝えします。</description>
+      <enclosure url="https://hanedaict.github.io/newspicker/episodes/2026-12-31_090412.mp3" type="audio/mpeg" length="11439020" />
+      <podcast:transcript url="https://hanedaict.github.io/newspicker/episodes/2026-12-31_090412.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>11:54</itunes:duration>
+      <itunes:summary>おはようございます。12月31日のワールド AI ニュースです。本日は、グーグルの最新モデルであるジェミニ 4のコード流出事件に連邦捜査局、エフビーアイが介入したニュースや、ソニーがプレイステーション利用者のデータを無断でエーアイ学習に利用していた疑い、そして2026年という激動の一年を振り返る総括を中心にお伝えします。</itunes:summary>
+    </item>
     <item>
       <title>ワールド AI ニュース 2026-12-30 09:03:40</title>
       <link>https://hanedaict.github.io/newspicker/episodes/2026-12-30_090340.mp3</link>
