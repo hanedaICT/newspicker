@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Fri, 01 Jan 2027 08:56:50 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:14:43 +0900</lastBuildDate>
+    <item>
+      <title>ワールド AI ニュース 2027-01-02 09:12:45</title>
+      <link>https://hanedaict.github.io/newspicker/episodes/2027-01-02_091245.mp3</link>
+      <guid isPermaLink="false">https://hanedaict.github.io/newspicker/episodes/2027-01-02_091245.mp3</guid>
+      <pubDate>Sat, 02 Jan 2027 09:14:43 +0900</pubDate>
+      <description>おはようございます。1月2日のワールド AI ニュースです。中国が暴走するエーアイを強制停止・破壊できる権限を政府に与える新たな法案を提案したほか、アメリカ各州でメンタルヘルスやディープフェイクを規制する2027年の新法が本日施行されました。また、エーアイチャットボットによる実害を巡る提訴が相次いでいます。</description>
+      <enclosure url="https://hanedaict.github.io/newspicker/episodes/2027-01-02_091245.mp3" type="audio/mpeg" length="12839852" />
+      <podcast:transcript url="https://hanedaict.github.io/newspicker/episodes/2027-01-02_091245.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>13:22</itunes:duration>
+      <itunes:summary>おはようございます。1月2日のワールド AI ニュースです。中国が暴走するエーアイを強制停止・破壊できる権限を政府に与える新たな法案を提案したほか、アメリカ各州でメンタルヘルスやディープフェイクを規制する2027年の新法が本日施行されました。また、エーアイチャットボットによる実害を巡る提訴が相次いでいます。</itunes:summary>
+    </item>
     <item>
       <title>ワールド AI ニュース 2027-01-01 08:55:06</title>
       <link>https://hanedaict.github.io/newspicker/episodes/2027-01-01_085506.mp3</link>
@@ -169,6 +180,5 @@
       <itunes:duration>16:49</itunes:duration>
       <itunes:summary>おはようございます。12月19日のワールド AI ニュースです。本日は、グーグルの著名な研究者が「エーアイのチェルノブイリ」への懸念を表明して辞任した衝撃的なニュースや、アメリカの4つの州が中国のエーアイ企業を含む巨大テック企業を提訴した続報、さらにエーアイによる業務効率化で週休2.5日制と賃上げを実現した企業の話題など、最新のトピックをお届けします。</itunes:summary>
     </item>
-    
   </channel>
 </rss>
